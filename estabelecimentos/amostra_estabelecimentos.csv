@@ -1,0 +1,6 @@
+﻿cnpj_basico,cnpj_ordem,cnpj_dv,identificador_matriz_filial,nome_fantasia,situacao_cadastral,data_situacao_cadastral,motivo_situacao_cadastral,nome_cidade_exterior,pais,data_inicio_atividade,cnae_fiscal_principal,cnae_fiscal_secundaria,tipo_logradouro,logradouro,numero,complemento,bairro,cep,uf,codigo_municipio,ddd_1,telefone_1,ddd_2,telefone_2,ddd_fax,fax,correio_eletronico,situacao_especial,data_situacao_especial
+37637816,0001,30,1,AUTO MECANICA GUEDES,04,20180904,63,,,19930309,4520001,"4520002,4520003,4520004",AVENIDA,SERGIPE,416,,CAMPINAS,74520010,GO,9373,,,,,,,,,
+01301519,0001,72,1,ESCOLA ESTADUAL SILVA DOURADO,02,19980728,00,,,19960710,8550302,"8513900,8520100",RUA,SALVADOR FRANCISCO AZEVEDO,SN,QUADRA54                  LOTE  16,CENTRO,77330000,TO,9247,63,36531151,63,36531347,63,36531347,SILVADOURADO12@GMAIL.COM,,
+57398075,0001,90,1,,08,20081231,71,,,19870507,5611201,,RUA,DR COSTA AGUIAR,237,,CENTRO,13010061,SP,6291,,,,,,,,,
+20234118,0001,91,1,BAR DE LOURDES,08,19800111,01,,,19780623,8888888,,RUA,DIAMANTINA,95F,,CABANA,30512250,MG,4123,,,,,,,,,
+04682600,0001,38,1,,08,20141205,01,,,20010912,7020400,"8550301,8550302",,CALCADA ANTARES,249,SALA 22,CENTRO DE APOIO II,06541065,SP,7047,,,,,,,,,
